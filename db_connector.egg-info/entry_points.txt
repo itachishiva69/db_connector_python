@@ -1,0 +1,2 @@
+[console_scrips]
+db_connector = db_connector.main:run
